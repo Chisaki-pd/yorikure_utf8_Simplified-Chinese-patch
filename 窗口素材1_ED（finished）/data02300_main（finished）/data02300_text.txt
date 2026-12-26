@@ -1,0 +1,95 @@
+yked_staff0.png
+制作スタッフ
+
+yked_staff1b.png
+サブキャラクター／SD原画　奏ナコト
+原画補佐　よねくらこうへい
+                  ひらひら
+                  カズマサ
+                  流かさね
+
+yked_staff1u.png
+原画　萌木原ふみたけ
+
+yked_staff2b.png
+グラフィック　ゆーれー
+                        ひろりん
+                        安威拓郎
+                        NAKAM
+ゲームロゴデザイン　長岡建蔵
+背景　すたじお月夜
+イベントCG背景　篝みき
+
+yked_staff2u.png
+シナリオ　水月紗鳥　てつじん　芳井一
+
+yked_staff3b.png
+ま～まれぇど　半分の零(FAUORITE)　株式会社エクスキャディ
+Loop-LLC　UnicoЯn (株式会社Grape)　乱姫龍（エイトスコア）
+株式会社天沼矛　株式会社アルトワークス　株式会社クリープ
+
+yked_staff3u.png
+グラフィック協力　すみっ子 瑞希　錨木かんら
+村政竜之輔　蒼村かな　テラカッパ　りこ子　深煎り牡丹
+伊武もいな　流かさね　悠久F・SS
+
+yked_staff4b.png
+ムービー制作　PRHYTHM UISION
+OPテーマ曲　アカリノアリカ
+歌: Kicco
+作詞: KOKOMI
+作曲/編曲: 水野大輔
+EDテーマ曲　FrameOver
+歌: Kicco
+作詞/作曲/編曲: 水野大輔
+
+yked_staff4u.png
+BGM制作　HMRエンターテインメント
+       　　　 新井健史　大川茂伸　濱田恭輔　町田勇哉
+
+yked_staff5b.png
+栗島ほおずき　相模恋
+江北実　花宮楓
+鴻洲家久　池田優希
+悠生 夜空　木崎りき　安藤慶多　奏太　野性の闇　麦野マキナ
+豪淫具 我道　大林大　羽生羽見　明里芽依　羽純あいる　乙原 蜜
+あまかぜ ちよ　遊里道 美景　潮谷篭愛　水野有菜　伊達あおば
+
+yked_staff5u.png
+CV　木那里もみじ　茅ヶ崎リリィ
+　　 笹浦すずな　桃山いおん
+　　 稜未小乃葉　春乃いろは
+　　 斑鳩和羽　奏雨
+
+yked_staff6b.png
+音声収録　鬼澤びーのすけ
+
+　　音声編集　ワルのへりょうへい
+　　やまなかけんじ
+　　コウイチカブ
+　　TMKRRN
+
+yked_staff6u.png
+音響制作・指揮　BraveHearts／佐々木智経
+音響ディレクション　吉戸正樹　いけだみのる
+録音スタジオ　BraveHeartsStudio
+
+yked_staff7b.png
+　システムデザイン　WINFANWORKS
+　　システムスクリプト　いこもといさや
+　　　ゲームスクリプト　里見心
+デバッグ　katokuji　スプリッター有田　ミトケ・マシロスキー
+幽鬼　りおかじかこ　THE・KORIKI　All Lump of Sugar Staff
+
+yked_staff7u.png
+プログラム　Dan(BURIKO)
+　　　　　　　Darios Sawm(BURIKO)
+
+yked_staff8b.png
+ディレクション
+　信岡明　　　プロデュース
+　　　　　　　　かわうそp
+
+yked_staff8u.png
+広報　トン様　ひろりん　かわうそp
+　WEB制作　あぽろ

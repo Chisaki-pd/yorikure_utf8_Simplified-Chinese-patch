@@ -1,0 +1,96 @@
+SGMsgWnd600001.png  清司 == 清司
+SGMsgWnd600002.png  もみじ == 红叶
+SGMsgWnd600003.png  すずな == 铃奈
+SGMsgWnd600004.png  小乃葉 == 小乃叶
+SGMsgWnd600005.png  和羽 == 和羽
+SGMsgWnd600006.png  実 == 实
+SGMsgWnd600007.png  ほおずき == 鬼灯
+SGMsgWnd600008.png  家久 == 家久
+SGMsgWnd600009.png  アナウンス == 电车广播
+SGMsgWnd600010.png  観光客 == 游客
+SGMsgWnd600011.png  魚屋の店主 == 鱼店店主
+SGMsgWnd600012.png  肉屋の大将 == 肉店店主
+SGMsgWnd600013.png  江北父 == 江北的父亲
+SGMsgWnd600014.png  男子生徒 == 男学生
+SGMsgWnd600015.png  生徒 == 学生
+SGMsgWnd600016.png  生徒A == 学生A
+SGMsgWnd600017.png  生徒B == 学生B
+SGMsgWnd600018.png  生徒C == 学生C
+SGMsgWnd600019.png  電気店の店長 == 电器店店长
+SGMsgWnd600020.png  担任 == 班主任
+SGMsgWnd600021.png  クラスメイト == 同学
+SGMsgWnd600022.png  クラスメイトA == 同学A
+SGMsgWnd600023.png  クラスメイトB == 同学B
+SGMsgWnd600024.png  クラスメイトC == 同学C
+SGMsgWnd600025.png  女生徒 == 女学生
+SGMsgWnd600026.png
+SGMsgWnd600027.png  清司＆もみじ == 清司＆红叶
+SGMsgWnd600028.png  清司＆すずな ==  清司＆铃奈
+SGMsgWnd600029.png  清司＆もみじ＆すずな＆和羽 == 清司＆红叶＆铃奈＆和羽
+SGMsgWnd600030.png  もみじ＆すずな＆小乃葉＆和羽 == 红叶＆铃奈＆小乃叶＆和羽 
+SGMsgWnd600031.png  すずな＆和羽 == 铃奈＆和羽
+SGMsgWnd600032.png  すずな＆実 == 铃奈＆实
+SGMsgWnd600033.png  すずな＆小乃葉＆和羽 == 铃奈＆小乃叶＆和羽
+SGMsgWnd600034.png  すずな＆小乃葉＆和羽＆実 == 铃奈＆小乃叶＆和羽＆实
+SGMsgWnd600035.png  家久＆実 == 家久＆实
+SGMsgWnd600036.png  みんな == 大家
+SGMsgWnd600037.png  クラスメイト一同 == 全班同学
+SGMsgWnd600038.png  全員 == 所有人
+SGMsgWnd600039.png  清司＆すずな＆もみじ == 清司＆铃奈＆红叶
+SGMsgWnd600040.png  すずな＆和羽＆小乃葉 == 铃奈＆和羽＆小乃叶
+SGMsgWnd600041.png  通りすがりの男の子 == 路过的男孩
+SGMsgWnd600042.png  通行人A == 行人A
+SGMsgWnd600043.png  通行人B == 行人B
+SGMsgWnd600044.png  通行人C == 行人C
+SGMsgWnd600045.png  通行人幻夷 == 行人幻夷
+SGMsgWnd600046.png  警備員 == 警卫
+SGMsgWnd600047.png  暴走する幻夷A == 狂暴的幻夷A
+SGMsgWnd600048.png  暴走する幻夷B == 狂暴的幻夷B
+SGMsgWnd600049.png  暴走幻夷 == 暴走幻夷
+SGMsgWnd600050.png  教師 == 教师
+SGMsgWnd600051.png  小乃葉の母 == 小乃叶的母亲
+SGMsgWnd600052.png  気象予報士 == 气象预报员
+SGMsgWnd600053.png  店員 == 店员
+SGMsgWnd600054.png  長池 == 长池
+SGMsgWnd600055.png  清司＆もみじ＆すずな＆和羽 == 清司＆红叶＆铃奈＆和羽
+SGMsgWnd600056.png  清司＆小乃葉 == 清司＆小乃叶
+SGMsgWnd600057.png  もみじ＆すずな ==  红叶＆铃奈
+SGMsgWnd600058.png  もみじ＆小乃葉 == 红叶＆小乃叶
+SGMsgWnd600059.png  もみじ＆小乃葉＆ほおずき == 红叶＆小乃叶＆鬼灯
+SGMsgWnd600060.png  小乃葉＆清司 == 小乃叶＆清司
+SGMsgWnd600061.png  生徒A B C == 学生A B C
+SGMsgWnd600062.png  清司＆すずな＆和羽 == 清司＆铃奈＆和羽
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
