@@ -17,9 +17,9 @@ Lump of sugar 是 [方糖社](https://lumpofsugar.co.jp) 的商标。
 
 相关链接：
 
-[BiliBili:]() 
+[BiliBili:【汉化】缘染此叶、化作恋红](https://www.bilibili.com/video/BV1HFSnzqEpJ) 
 
-[鲲Galgame补丁：縁りて此の葉は紅に](https://www.moyu.moe/galgame/186) 
+[鲲Galgame补丁详情页：縁りて此の葉は紅に-中文AI翻译润色补丁](https://www.moyu.moe/resource/36192) 
 
 [VNDB：Yorite Konoha wa Kurenai ni - 縁りて此の葉は紅に](https://vndb.org/v21717)
 
@@ -48,14 +48,17 @@ Lump of sugar 是 [方糖社](https://lumpofsugar.co.jp) 的商标。
 两个种族开始共存，至今已有数百年——
 
 
-因红叶而繁荣的，山麓的地方都市『继椛实町（つぐもみちょう）』。
+
+因枫叶而繁荣的，山麓的地方都市『继椛实町（つぐもみちょう）』。
 
 在传为幻夷发源地的这个小镇，笹浦清司遇到了一位少女。
 
 『——终于见到你了……！』
 
 
+
 那是，自古以来在无数故事中被编织出的光景。
+
 
 
 兽耳与尾巴——幻夷的少女眼眸湿润，嘴角微绽。
@@ -65,15 +68,19 @@ Lump of sugar 是 [方糖社](https://lumpofsugar.co.jp) 的商标。
 『那个，那个。我的……不，我是——』
 
 
+
 ——是的。
 
 这是由来正统、古色古香的恋爱故事（ラブストーリー）——
 
 
+
 『我是————主人的宠物哦♪』
 
 
+
 才怪！！
+
 
 
 爱的告白——或者说，做出了宠物宣言的少女的真面目。
@@ -83,15 +90,18 @@ Lump of sugar 是 [方糖社](https://lumpofsugar.co.jp) 的商标。
 ……比这更重要的是，因自称宠物少女的来袭而剧变的清司的周边。
 
 
+
 这是刻在共存历史中的，新的一页。
 
 共同繁荣——共荣的故事。
 
 
+
 在幻夷聚集的这个继椛实町，他所前往的方向是——
 
 
-【文本来源于touchgal】
+
+【文本来源于鲲Galgame】
 
 
 ## License
@@ -133,11 +143,11 @@ GNU AGPL 要求在派生作品中保留原始软件的许可证和源代码信�
 
 **下载时，我们默认您已接受上述许可协议。**
 
-下载链接1：[GitHub]()，选择下载汉化补丁安装程序（约290MB）。
+下载链接1：[GitHub](https://github.com/Chisaki-pd/yorikure_utf8_Simplified-Chinese-patch/releases)，选择下载汉化补丁安装程序（约290MB）。
 
-下载链接2：[百度网盘]()，提取码：0721。
+下载链接2：[百度网盘](https://pan.baidu.com/share/init?surl=IbD6gXFnGHcFW8ynbUSx4A&pwd=0721)，提取码：0721。
 
-下载链接3：[OneDrive]()。
+下载链接3：[鲲Galgame补丁](https://www.moyu.moe/resource/36192)。
 
 下载上面提供的安装包，双击运行，根据安装向导的提示选择游戏文件存放的路径并安装。
 
@@ -155,7 +165,7 @@ GNU AGPL 要求在派生作品中保留原始软件的许可证和源代码信�
 
 ![安装6](guide/install6.png)
 
-补丁附带字体文件“思源黑体M”（位于文件夹“简中补丁附加文件/【字体】思源黑体M”中），推荐安装和使用该字体。
+补丁包附带字体文件“思源黑体M”（位于文件夹“简中补丁附加文件/【字体】思源黑体M”中），推荐安装和使用该字体。
 
 ![安装3](guide/install7.png)
 
