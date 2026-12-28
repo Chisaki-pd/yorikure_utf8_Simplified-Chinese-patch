@@ -136,6 +136,37 @@ GNU AGPL 要求在派生作品中保留原始软件的许可证和源代码信�
 
 此外，本仓库的所有内容请勿用于任何其他用途，仅允许个人测试、学习和交流使用，禁止一切转载与二次分发！
 
+## 安装效果展示
+
+标题页面
+
+![标题页面展示](guide/show_title.png)
+
+系统设定页面
+
+![系统设定页面（部分）展示](guide/show_config.png)
+
+存档页面
+
+![存档页面展示](guide/show_save.png)
+
+鉴赏页面
+
+![鉴赏页面（BGM部分）展示](guide/show_extra_1.png)
+
+![鉴赏页面（立绘鉴赏）展示](guide/show_extra_2.png)
+
+游戏进行页面
+
+![游戏进行页面展示1](guide/show_playing_1.png)
+
+![游戏进行页面展示2](guide/show_playing_2.png)
+
+![游戏进行页面展示3](guide/show_playing_3.png)
+
+![游戏进行页面展示4](guide/show_playing_4.png)
+
+（对部分语句添加了注解，便于理解剧情内容）
 
 ## 补丁下载&安装
 
